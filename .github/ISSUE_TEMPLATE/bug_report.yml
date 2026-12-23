@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible issue in the code or documentation
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private recordings, personal information, or credentials.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the expected behavior and a concise description.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Use synthetic or public, appropriately licensed test data only.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Python version, operating system, and relevant package versions
+    validations:
+      required: false
