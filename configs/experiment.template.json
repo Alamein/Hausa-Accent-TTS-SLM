@@ -1,0 +1,26 @@
+{
+  "_note": "Planning template only; the repository does not yet include a training runner that consumes this file.",
+  "experiment_name": "hausa-tts-slm-baseline",
+  "data": {
+    "manifest": "data/metadata/manifest.csv",
+    "split_policy": "speaker_disjoint"
+  },
+  "text": {
+    "representation": "hausa_orthographic",
+    "normalization_version": "document-in-run-record"
+  },
+  "model": {
+    "family": "autoregressive_codec_token_language_model",
+    "speaker_conditioning": false,
+    "variety_conditioning": false,
+    "codec_name": null,
+    "codec_version": null
+  },
+  "training": {
+    "seed": null,
+    "batch_size": null,
+    "learning_rate": null,
+    "training_steps": null,
+    "hardware": null
+  }
+}

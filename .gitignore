@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local data, recordings, and generated artifacts
+/data/audio/
+/data/raw/
+/data/processed/
+/data/metadata/manifest.csv
+/checkpoints/
+/outputs/
+/runs/
+*.wav
+*.flac
+*.mp3
+*.pt
+*.pth
+*.safetensors
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
