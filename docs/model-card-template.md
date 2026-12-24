@@ -4,14 +4,15 @@
 
 - Model name/version:
 - Release date and code revision:
-- Architecture and parameter count:
+- Pretrained base model, source, and license:
+- Fine-tuning method, architecture, and parameter count:
 - Training objective and tokenizer:
 - Speech codec, version, source, and license:
 - Maintainers/contact:
 
 ## Intended use
 
-- Supported language(s), text conventions, and varieties:
+- Supported input language(s), text conventions, and target accent/varieties:
 - Intended applications:
 - Out-of-scope uses:
 
@@ -26,10 +27,11 @@
 
 ## Evaluation
 
-- Baselines and test protocol:
+- Baselines (including the unadapted pretrained model) and test protocol:
 - Objective results and uncertainty:
 - Human evaluation protocol and results:
 - Seen/unseen-speaker results:
+- Accent consistency across languages:
 - Known failure modes:
 
 ## Risks and limitations
