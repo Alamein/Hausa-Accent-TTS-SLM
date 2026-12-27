@@ -13,10 +13,16 @@ workspace. The latter is ignored by Git. Required columns:
 | --- | --- |
 | `utterance_id` | Stable, non-identifying unique recording ID |
 | `audio_path` | Path relative to the chosen audio root |
-| `text` | Exact spoken transcript, preserving Hausa orthography |
+| `text` | Exact spoken transcript in the language spoken, preserving its orthography (for example Hausa or English) |
 | `speaker_id` | Random pseudonymous ID; keep the identity key separately |
-| `variety` | Consented self-description using a documented label scheme, or `unspecified` |
+| `variety` | Consented self-description of the speaker's accent/variety using a documented label scheme, or `unspecified` |
 | `split` | `train`, `validation`, or `test` |
+
+The target speakers are native Nigerian Hausa-accented speakers. Recordings may
+cover more than one language, so the transcript should always match the language
+actually spoken. Because the project aims to work with relatively limited
+regional speech data, document how many speakers, utterances, and hours each
+language contributes.
 
 Do not put names, phone numbers, exact addresses, or free-text biographies in
 the manifest. Keep any consent or contact records outside the repository and

@@ -2,19 +2,23 @@
 
 Use this as a planning template, not as evidence of completed work.
 
-1. **Title and abstract:** State the task, language/variety scope, method, data
-   and evaluation at a high level. Add numerical claims only after analysis.
+1. **Title and abstract:** State the task (multilingual text-to-speech with a Nigerian
+   Hausa accent), the languages and accent scope, method, data and evaluation at
+   a high level. Add numerical claims only after analysis.
 2. **Motivation and contributions:** Explain the gap and list contributions
    that are directly supported by released artifacts and experiments.
-3. **Related work:** Cover low-resource and multilingual TTS, speech-token
-   language models, Hausa language resources, pronunciation/orthography, and
-   responsible speech data. Verify citations and distinguish related systems.
+3. **Related work:** Cover low-resource and multilingual TTS, accent-adaptive
+   and cross-lingual speech generation, fine-tuning of pretrained speech models,
+   small speech-token language models, Hausa language resources,
+   pronunciation/orthography, and responsible speech data. Verify citations and distinguish related systems.
 4. **Data:** Describe source, consent, license/access, collection protocol,
    speaker-disjoint splits, text normalization, recording conditions, coverage,
    exclusions, and limitations without exposing participant identities.
-5. **Method:** Specify text representation, codec provenance, model
-   architecture, conditioning, training objective, decoding, and compute.
-6. **Experimental setup:** State baselines, ablations, metrics, human-listener
+5. **Method:** Specify the pretrained base model, text representation,
+   codec provenance, fine-tuning strategy, conditioning, training objective,
+   decoding, and compute.
+6. **Experimental setup:** State baselines (including the unadapted pretrained model),
+   ablations, metrics, cross-lingual accent-consistency checks, human-listener
    protocol, random seeds, and test-set protection.
 7. **Results:** Report all planned comparisons, uncertainty, negative results,
    and subgroup limitations. Avoid unsupported causal or generalization claims.

@@ -1,27 +1,37 @@
 # Hausa Accent TTS-SLM
 
-An open research codebase for investigating text-to-speech with controllable Hausa
-variety and speaker conditioning. The repository currently contains a proposed
+An open research codebase for a Small Language Model (SLM)-based multilingual
+text-to-speech (TTS) system that turns text in multiple languages into speech with
+a Nigerian Hausa accent. The repository currently contains a proposed
 architecture, research and data protocols, and a small dataset-manifest validator.
 It does **not** contain a trained model, audio corpus, or reported experimental
 results.
 
 ## Research goal
 
-Study whether a speech-language-model (SLM) TTS approach can produce natural,
-intelligible Hausa speech while representing speaker and Hausa variety
-responsibly. Treat variety labels as self-reported, consented metadata—not as
-ethnicity or a proxy inferred from a voice. Do not claim a system is
-"accent-preserving" or "good at Hausa" until the evaluation supports that claim.
+Study whether an existing pretrained multilingual TTS model can be adapted, by
+fine-tuning on curated speech from native Nigerian Hausa-accented speakers, to
+generate speech from text in different languages that keeps the meaning of the
+input and reflects a Nigerian Hausa accent. Attention goes to pronunciation,
+accent characteristics, naturalness, intelligibility, and consistency across the
+supported languages, and to how far this is possible with relatively limited
+regional speech data. The expected outcome is a functional prototype showing the
+approach is feasible, with potential uses in education, accessibility, digital
+communication, and voice-based AI. Treat accent and variety labels as
+self-reported, consented metadata—not as ethnicity or a proxy inferred from a
+voice. Do not claim a system is "accent-preserving" or "good at Hausa-accented
+speech" until the evaluation supports that claim.
 
 ## Proposed architecture
 
-Text (orthographic baseline; phoneme/lexicon ablations) and optional variety and
-speaker conditions feed a text-conditioned autoregressive model that predicts
-discrete acoustic codec tokens. A codec decoder renders the tokens as audio.
-Train and evaluate a clear unconditioned baseline before testing variety
-conditioning. See [docs/architecture.md](docs/architecture.md) for the module
-diagram, ablations, and open design decisions.
+Text in any supported language (orthographic baseline; phoneme/lexicon
+ablations) and optional variety and speaker conditions feed a pretrained
+multilingual TTS model, built on a small language model that predicts discrete
+acoustic codec tokens. The model is fine-tuned on Nigerian Hausa-accented speech,
+and a codec decoder renders the tokens as audio. Evaluate the unadapted
+pretrained model and a fine-tuned model without extra conditioning before testing
+variety conditioning. See [docs/architecture.md](docs/architecture.md) for the
+module diagram, ablations, and open design decisions.
 
 ## Repository map
 
